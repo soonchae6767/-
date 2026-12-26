@@ -1,0 +1,6 @@
+{
+  "name": "야간 수렵: 티라노의 숲",
+  "description": "비 오는 안개 숲에서 초식공룡의 피를 채취하고 헬기를 불러 탈출하는 1인칭 공포 생존 게임.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
